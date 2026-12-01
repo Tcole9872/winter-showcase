@@ -98,22 +98,57 @@ main > section {
    ========================================================== */
 
 /* R1: Reset and page edges */
+*
+*::before 
+*::after {
+  box-sizing: border-box;
+}
 
+body {
+  margin: 0;
+  padding: 0;
+}
 
 /* R2: Project cards (box model) */
-
+.card {
+  width: 280px;
+  border: 2px solid #1F3864;
+  padding: 20px;
+}
 
 /* R3: Scrolling schedule (overflow) */
-
+.schedule-box {
+  height: 200px;
+  overflow-y: auto;
+  padding: 0px 20px;
+}
 
 /* R4: Floated poster (float) */
-
+.poster {
+  float: right;
+  padding-left: 24px;
+  padding-bottom: 24px;
+}
+.about {
+  display: flow-root;
+}
 
 /* R5: Winner badge (position) */
-
+.card {
+  position: relative;
+}
+.badge {
+  position: absolute;
+  right: -12px;
+  top: -12px;
+}
 
 /* R6: Sticky header (position) */
-
+.site-header {
+  position: sticky;
+  z-index: 1000;
+  top: 0;
+}
 
 /* ==========================================================
    PART 2: FLEXBOX
